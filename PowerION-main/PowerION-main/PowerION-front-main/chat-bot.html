@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assistente Virtual - Poweríon</title>
+    <link rel="icon" type="image/png" href="assets/power.png">
+    <link rel="stylesheet" href="style/style.css">
+    <link rel="stylesheet" href="style/chatbot.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <style>
+        /* Estilos adicionais para melhorar a experiência */
+        .typing-indicator {
+            display: none;
+            padding: 10px;
+            background-color: var(--gray-light);
+            border-radius: 18px;
+            margin-bottom: 10px;
+            align-self: flex-start;
+            max-width: 80px;
+        }
+        
+        .typing-dot {
+            float: left;
+            width: 8px;
+            height: 8px;
+            margin: 0 4px;
+            background: var(--gray-dark);
+            border-radius: 50%;
+            opacity: 0;
+            animation: loadingFade 1s infinite;
+        }
+        
+        .typing-dot:nth-child(1) {
+            animation-delay: 0s;
+        }
+        
+        .typing-dot:nth-child(2) {
+            animation-delay: 0.2s;
+        }
+        
+        .typing-dot:nth-child(3) {
+            animation-delay: 0.4s;
+        }
+        
+        @keyframes loadingFade {
+            0% {
+                opacity: 0;
+            }
+            50% {
+                opacity: 0.8;
+            }
+            100% {
+                opacity: 0;
+            }
+        }
+        
+        .status-online {
+            color: var(--success);
+        }
+        
+        .status-offline {
+            color: var(--danger);
+        }
+        
+        .api-error {
+            color: var(--danger);
+            font-size: 0.9rem;
+            margin-top: 5px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo-placeholder">
+            <i class="fas fa-bolt logo-icon"></i>
+            <h1>Poweríon</h1>
+        </div>
+        <div class="date-time">
+            <span id="current-date"></span>
+            <span id="current-time"></span>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="principal.php">Página Inicial</a></li>
+                <li><a href="alertas.html">Alertas</a></li>
+                <li><a href="sobre.html">Sobre</a></li>
+                <li><a href="configuraçoes.php">Configurações</a></li>
+                <li><a href="chat-bot.html" class="active">Assistente ION</a></li>
+                <li><a href="php/pagina.php">Perfil</a></li>
+                <li><a href="mapa.html">Mapa</a></li>
+                <li><a href="produtos.php" >Produtos</a></li>
+                <li><a href="php/logout.php">Sair</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="chatbot-container">
+        <section class="chatbot-header">
+            <div class="chatbot-avatar">
+                <i class="fas fa-robot"></i>
+            </div>
+            <div class="chatbot-info">
+                <h1>Assistente Virtual - ION</h1>
+                <p>Posso te ajudar com informações sobre quedas de energia, previsões e mais.</p>
+                <div class="chatbot-status">
+                    <span class="status-online"><i class="fas fa-circle"></i> Online</span>
+                </div>
+                <div id="api-status" class="api-error" style="display: none;"></div>
+            </div>
+        </section>
+
+        <section class="chatbot-content">
+            <div class="chat-messages" id="chat-messages">
+                <div class="message bot-message">
+                    <div class="message-content">
+                        <p>Olá! Sou o assistente virtual ION. Como posso te ajudar hoje?</p>
+                    </div>
+                    <div class="message-time" id="initial-message-time">14:30</div>
+                </div>
+                
+                <div class="typing-indicator" id="typing-indicator">
+                    <span class="typing-dot"></span>
+                    <span class="typing-dot"></span>
+                    <span class="typing-dot"></span>
+                </div>
+            </div>
+            
+            <div class="chat-input">
+                <input type="text" id="user-input" placeholder="Digite sua mensagem..." autocomplete="off">
+                <button id="send-btn"><i class="fas fa-paper-plane"></i></button>
+            </div>
+        </section>
+
+        <section class="chatbot-help">
+            <h2>Posso te ajudar com:</h2>
+            <div class="help-topics">
+                <div class="help-topic">
+                    <i class="fas fa-map-marked-alt"></i>
+                    <h3>Status por região</h3>
+                    <p>Verifique quedas de energia em sua localidade</p>
+                </div>
+                <div class="help-topic">
+                    <i class="fas fa-clock"></i>
+                    <h3>Previsão de retorno</h3>
+                    <p>Estimativas de quando a energia será restabelecida</p>
+                </div>
+                <div class="help-topic">
+                    <i class="fas fa-exclamation-triangle"></i>
+                    <h3>Reportar problemas</h3>
+                    <p>Informe sobre quedas ou problemas na rede</p>
+                </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <script>
+        function updateDateTime() {
+            const now = new Date();
+            const optionsDate = { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' };
+            document.getElementById('current-date').textContent = now.toLocaleDateString('pt-BR', optionsDate);
+            document.getElementById('current-time').textContent = now.toLocaleTimeString('pt-BR');
+        }
+        setInterval(updateDateTime, 1000);
+        updateDateTime();
+    </script>
+
+    <script src="private/chatbot.js"></script>
+</body>
+</html>

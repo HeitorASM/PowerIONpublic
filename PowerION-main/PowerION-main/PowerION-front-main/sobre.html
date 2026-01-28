@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre - Poweríon</title>
+    <link rel="icon" type="image/png" href="assets/power.png">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="style/sobre.css">
+</head>
+<body>
+    <header>
+        <div class="logo-placeholder">
+            <i class="fas fa-bolt logo-icon"></i>
+            <h1>Poweríon</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="principal.php">Início</a></li>
+                <li><a href="alertas.html">Alertas</a></li>
+                <li><a href="sobre.html" class="active">Sobre</a></li>
+                <li><a href="configuraçoes.php">Configurações</a></li>
+                <li><a href="chat-bot.html">Assistente ION</a></li>
+                <li><a href="php/pagina.php">Perfil</a></li>
+                <li><a href="mapa.html">Mapa</a></li>
+                <li><a href="produtos.php">Produtos</a></li>
+                <li><a href="php/logout.php">Sair</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="sobre-projeto">
+            <h2>Sobre o Projeto Poweríon</h2>
+            <p>O Poweríon é uma solução inovadora de monitoramento de energia desenvolvida para revolucionar a forma como usuários e empresas acompanham interrupções no fornecimento de energia elétrica. Nossa plataforma oferece informações em tempo real, históricos detalhados e análises preditivas para ajudar a mitigar os impactos das quedas de energia.</p>
+            
+            <h3>Nossa Missão</h3>
+            <p>Democratizar o acesso a informações sobre qualidade energética, empoderando consumidores e empresas com dados transparentes e confiáveis para melhor planejamento e tomada de decisão.</p>
+            
+            <h3>Objetivos</h3>
+            <ul>
+                <li>Fornecer alertas em tempo real sobre quedas de energia com precisão geográfica</li>
+                <li>Manter um histórico detalhado de interrupções para análise de padrões</li>
+                <li>Oferecer estatísticas visuais intuitivas sobre a qualidade do serviço energético</li>
+                <li>Permitir que usuários cadastrem e monitorem múltiplos locais de interesse</li>
+                <li>Promover transparência no fornecimento de energia através de dados abertos</li>
+                <li>Reduzir prejuízos econômicos causados por interrupções não planejadas</li>
+            </ul>
+        </section>
+
+        <section id="tecnologia">
+            <h2>Tecnologias Utilizadas</h2>
+            <div class="tech-grid">
+                <div>
+                    <h3>Front-end</h3>
+                    <ul>
+                        <li>HTML5 semântico para estruturação acessível</li>
+                        <li>CSS3 com variáveis e design responsivo</li>
+                        <li>JavaScript ES6+ para interatividade</li>
+                        <li>Chart.js para visualizações de dados em tempo real</li>
+                        <li>APIs de geolocalização para mapeamento preciso</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Back-end</h3>
+                    <ul>
+                        <li>PHP para processamento server-side</li>
+                        <li>Banco de dados MySQL para armazenamento eficiente</li>
+                        <li>Algoritmos de IA para previsão de falhas</li>
+                        <li>APIs RESTful para integração com outros sistemas</li>
+                    </ul>
+                </div>
+                <div>
+                    <h3>Infraestrutura</h3>
+                    <ul>
+                        <li>Servidores cloud escaláveis</li>
+                        <li>Sistema de notificações push</li>
+                        <li>Proteção de dados e criptografia</li>
+                        <li>Monitoramento contínuo de performance</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="equipe">
+            <h2>Nossa Equipe de Desenvolvimento</h2>
+            <p class="team-intro">Conheça os talentosos profissionais por trás do Poweríon, cada um contribuindo com expertise única para tornar este projeto realidade. clik para ver mais detalhes</p>
+            
+            <div class="team-grid">
+
+                <div class="team-member" onclick="toggleMember(this)">
+                    <div class="member-header">
+                        <div class="member-photo">
+                            <img src="assets/team/WhatsApp Image 2025-09-10 at 12.31.25.jpeg" alt="Profesor Italo nunes">
+                        </div>
+                        <h3>Mentor Profesor Italo nunes</h3>
+                        <p class="member-role">Mentor do Projeto</p>
+                    </div>
+                    <div class="member-details">
+                        <div class="member-expanded-content">
+                            <div class="member-expanded-photo">
+                                <img src="assets/team/WhatsApp Image 2025-09-10 at 12.31.25.jpeg" alt="Profesor Italo nunes">
+                            </div>
+                            <div class="member-expanded-info">
+                                <p>Nosso mentor e guia, fornecendo insights valiosos e orientação estratégica para garantir o sucesso do Poweríon desde a concepção até a implementação. Valeu Prof</p>
+                            </div>
+                        </div>
+                        <ul class="social-links">
+                            <li><a href="https://github.com/italo2403" target="_blank"><i class="fab fa-github"></i> GitHub</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="team-member" onclick="toggleMember(this)">
+                    <div class="member-header">
+                        <div class="member-photo">
+                            <img src="assets/team/heitor.jpg" alt="Heitor Assunção">
+                        </div>
+                        <h3>Heitor Assunção</h3>
+                        <p class="member-role">Desenvolvedor Full-Stack - Main dev</p>
+                    </div>
+                    <div class="member-details">
+                        <div class="member-expanded-content">
+                            <div class="member-expanded-photo">
+                                <img src="assets/team/heitorH.jpeg" alt="Heitor Assunção">
+                            </div>
+                            <div class="member-expanded-info">
+                                <p>Olá meu nome é Heitor Assunção Monteiro conhecido também como H.AM fui o responsável por desenvolver e idealizar toda a interface da PowerION. Minha atuação nesse projeto foi no desenvolvimento do front-end, do Back-end, da UI da powerION.</p>
+                            </div>
+                        </div>
+                        <ul class="social-links">
+                            <li><a href="https://www.instagram.com/heitormonteiro23/" target="_blank"><i class="fab fa-instagram"></i> Instagram</a></li>
+                            <li><a href="https://github.com/HeitorASM" target="_blank"><i class="fab fa-github"></i> GitHub</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="team-member" onclick="toggleMember(this)">
+                    <div class="member-header">
+                        <div class="member-photo">
+                            <img src="assets/team/vinicios.jpg" alt="Vinicius Bezerra">
+                        </div>
+                        <h3>Vinicius Bezerra</h3>
+                        <p class="member-role">Responsável pelo hardware</p>
+                    </div>
+                    <div class="member-details">
+                        <div class="member-expanded-content">
+                            <div class="member-expanded-photo">
+                                <img src="assets/team/vinicios.jpg" alt="Vinicius Bezerra">
+                            </div>
+                            <div class="member-expanded-info">
+                                <p>Especialista em hardware e sistemas embarcados, responsável pelo desenvolvimento dos dispositivos de monitoramento de energia que alimentam nossa plataforma com dados em tempo real.</p>
+                            </div>
+                        </div>
+                        <ul class="social-links">
+                            <li><a href="https://www.instagram.com/vinicios5u/" target="_blank"><i class="fab fa-instagram"></i> Instagram</a></li>
+                            <li><a href="https://github.com/DevViniciosBR" target="_blank"><i class="fab fa-github"></i> GitHub</a></li>                      </ul>
+                    </div>
+                </div>
+
+                <div class="team-member" onclick="toggleMember(this)">
+                    <div class="member-header">
+                        <div class="member-photo">
+                            <img src="assets/team/nicolas.jpg" alt="Nicolas Gabriel">
+                        </div>
+                        <h3>Nicolas Gabriel</h3>
+                        <p class="member-role">Desenvolvedor Full-Stack - Main dev</p>
+                    </div>
+                    <div class="member-details">
+                        <div class="member-expanded-content">
+                            <div class="member-expanded-photo">
+                                <img src="assets/team/nicolas.jpg" alt="Nicolas Gabriel">
+                            </div>
+                            <div class="member-expanded-info">
+                                <p>Prazer meu nome é Nicolas Gabriel tenho 16 anos e faço Desenvolvimento de sistemas no Senac. No nosso projeto integrador eu fiz a documentação, back-end, front-end e protótipos. Desde já espero que gostem do nosso projeto, obrigado!</p>
+                            </div>
+                        </div>
+                        <ul class="social-links">
+                            <li><a href="https://www.instagram.com/biel.znrx/" target="_blank"><i class="fab fa-instagram"></i> Instagram</a></li>
+                            <li><a href="https://github.com/bielznrx" target="_blank"><i class="fab fa-github"></i> GitHub</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="team-member" onclick="toggleMember(this)">
+                    <div class="member-header">
+                        <div class="member-photo">
+                            <img src="assets/team/cauan.jpg" alt="Cauan Silva">
+                        </div>
+                        <h3>Cauan Silva</h3>
+                        <p class="member-role"></p>
+                    </div>
+                    <div class="member-details">
+                        <div class="member-expanded-content">
+                            <div class="member-expanded-photo">
+                                <img src="assets/team/cauan.jpg" alt="Cauan Silva">
+                            </div>
+                            <div class="member-expanded-info">
+                                <p></p>
+                            </div>
+                        </div>
+                        <ul class="social-links">
+                            <li><a href="https://www.instagram.com/cauanwz/" target="_blank"><i class="fab fa-instagram"></i> Instagram</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="team-member" onclick="toggleMember(this)">
+                    <div class="member-header">
+                        <div class="member-photo">
+                            <img src="assets/team/mateus.jpg" alt="Mateus Oliveira">
+                        </div>
+                        <h3>Mateus Oliveira</h3>
+                        <p class="member-role"></p>
+                    </div>
+                    <div class="member-details">
+                        <div class="member-expanded-content">
+                            <div class="member-expanded-photo">
+                                <img src="assets/team/mateus.jpg" alt="Mateus Oliveira">
+                            </div>
+                            <div class="member-expanded-info">
+                                <p>Me chamo Mateus, sou estudante de DS e integrante do projeto PowerION. No projeto, ajudei nos diagramas e nos requisitos do nosso site. Espero ter feito um bom trabalho e conseguir prosseguir com esse projeto!</p>
+                            </div>
+                        </div>
+                        <ul class="social-links">
+                            <li><a href="https://www.instagram.com/matteuslk3/" target="_blank"><i class="fab fa-instagram"></i> Instagram</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contato">
+            <h2>Entre em Contato</h2>
+            <p>Tem dúvidas, sugestões ou precisa de suporte? Podemos ajudar agora mesmo!</p>
+            <address>
+                Email: <a href="mailto:contato@powerion.com">contato@powerion.com</a><br>
+            </address>
+        </section>
+    </main>
+
+    <footer>
+        <p id="ultimaAtualizacao">Última atualização: ...</p>
+        <p>&copy; 2023 Poweríon - Todos os direitos reservados</p>
+    </footer>
+
+    <script src="js/sobre.js"></script>
+</body>
+</html>
